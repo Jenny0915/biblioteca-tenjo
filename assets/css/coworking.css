@@ -1,0 +1,502 @@
+/* =========================================================
+   COWORKING.CSS
+   Estilos exclusivos de la vista Reserva de Coworking
+   Requiere styles.css como base
+   ========================================================= */
+
+.coworking-page {
+  background:
+    linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.93)),
+    url('../img/contacto/bg-paper-texture.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+/* =========================
+   HERO
+   ========================= */
+.coworking-hero {
+  padding-top: 110px;
+  padding-bottom: 28px;
+}
+
+.coworking-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-custom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: var(--color-neutral-600);
+}
+
+.breadcrumb-custom a {
+  text-decoration: none;
+  color: var(--color-accent-dark);
+}
+
+.breadcrumb-custom a:hover {
+  color: var(--color-secondary);
+}
+
+.breadcrumb-custom .current {
+  color: var(--color-neutral-700);
+}
+
+.search-coworking {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.90);
+  border: 1px solid rgba(98, 97, 97, 0.18);
+  border-radius: 999px;
+  padding: 6px 8px 6px 16px;
+  min-width: 320px;
+  box-shadow: var(--shadow-sm);
+}
+
+.search-coworking input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-family: var(--font-body);
+  color: var(--color-neutral-900);
+  font-size: 0.98rem;
+}
+
+.search-coworking button {
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 6px 8px;
+}
+
+.coworking-hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 20px;
+  min-height: 420px;
+}
+
+.coworking-copy h1 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 4rem;
+  line-height: 0.95;
+  margin-bottom: 18px;
+}
+
+.coworking-copy p {
+  font-size: 1.2rem;
+  color: var(--color-neutral-700);
+  max-width: 31ch;
+  margin-bottom: 8px;
+}
+
+.coworking-alert-box {
+  margin-top: 26px;
+  background: rgba(255,255,255,0.48);
+  border: 1px solid rgba(98, 97, 97, 0.14);
+  border-radius: 16px;
+  padding: 18px 22px;
+  box-shadow: var(--shadow-sm);
+  color: var(--color-neutral-700);
+  font-size: 1.04rem;
+}
+
+.coworking-hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 420px;
+  padding: 10px 0;
+}
+
+.coworking-hero-visual img {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: none;
+}
+
+/* =========================
+   FORMULARIO
+   ========================= */
+.coworking-form-section {
+  padding: 18px 0 80px;
+}
+
+.coworking-grid {
+  display: grid;
+  grid-template-columns: 0.86fr 1.14fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.coworking-sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.coworking-info-card {
+  background: rgba(255,255,255,0.48);
+  border: 1px solid rgba(98, 97, 97, 0.14);
+  border-radius: 16px;
+  padding: 22px 20px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 18px;
+  flex-shrink: 0;
+}
+
+.coworking-info-card h2 {
+  font-family: var(--font-accent);
+  color: var(--color-primary);
+  font-size: 2rem;
+  margin-bottom: 18px;
+}
+
+.coworking-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.coworking-line + .coworking-line {
+  margin-top: 16px;
+}
+
+.coworking-icon {
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+}
+
+.coworking-line p {
+  margin: 0;
+  color: var(--color-neutral-700);
+  font-size: 1.03rem;
+}
+
+.coworking-side-illustration {
+  display: flex;
+  border-radius: 16px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.coworking-side-illustration img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 16px;
+}
+
+.coworking-form-wrapper {
+  background: rgba(255,255,255,0.44);
+  border: 1px solid rgba(98, 97, 97, 0.14);
+  border-radius: 18px;
+  padding: 26px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.coworking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-title h3 {
+  margin: 0;
+  font-family: var(--font-accent);
+  color: var(--color-primary);
+  font-size: 2rem;
+}
+
+.section-title h3 span {
+  color: var(--color-secondary);
+}
+
+.section-spaced {
+  margin-top: 8px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  color: var(--color-neutral-900);
+  font-size: 1rem;
+}
+
+.form-group label span {
+  color: var(--color-secondary);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  border: 1px solid rgba(98, 97, 97, 0.22);
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-neutral-900);
+  background: rgba(255,255,255,0.82);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: rgba(234, 193, 8, 0.85);
+  box-shadow: 0 0 0 4px rgba(234, 193, 8, 0.18);
+  background: rgba(255,255,255,0.96);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.form-row {
+  display: grid;
+  gap: 16px;
+}
+
+.two-cols {
+  grid-template-columns: 1fr 1fr;
+}
+
+.form-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.form-check-custom {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.form-check-custom input[type="checkbox"] {
+  margin-top: 4px;
+  accent-color: var(--color-accent-dark);
+}
+
+.form-check-custom label {
+  font-family: var(--font-body);
+  color: var(--color-neutral-700);
+  line-height: 1.5;
+}
+
+.form-check-custom a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.form-check-custom a:hover {
+  color: var(--color-secondary);
+}
+
+.error-message {
+  min-height: 18px;
+  color: var(--color-secondary);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.checkbox-error {
+  margin-top: -6px;
+}
+
+.form-actions {
+  margin-top: 2px;
+}
+
+.btn-coworking-enviar {
+  border: none;
+  border-radius: 12px;
+  padding: 15px 32px;
+  background: linear-gradient(180deg, var(--color-accent-soft) 0%, var(--color-accent-dark) 100%);
+  color: #fff;
+  font-family: var(--font-ui);
+  font-weight: 800;
+  font-size: 1.05rem;
+  box-shadow: 0 12px 24px rgba(234, 193, 8, 0.22);
+  cursor: pointer;
+}
+
+.btn-coworking-enviar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px rgba(234, 193, 8, 0.30);
+}
+
+.form-status {
+  min-height: 24px;
+  font-weight: 600;
+  margin-top: 4px;
+  color: var(--color-primary);
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 1199px) {
+  .coworking-copy h1 {
+    font-size: 3.4rem;
+  }
+
+  .coworking-copy p {
+    font-size: 1.1rem;
+    max-width: 35ch;
+  }
+
+  .section-title h3 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .coworking-hero {
+    padding-top: 96px;
+  }
+
+  .coworking-topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-coworking {
+    min-width: 100%;
+  }
+
+  .coworking-hero-content,
+  .coworking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coworking-copy h1 {
+    font-size: 3rem;
+  }
+
+  .coworking-copy p {
+    max-width: 100%;
+  }
+
+  .coworking-hero-visual {
+    min-height: auto;
+    padding-top: 10px;
+  }
+
+  .coworking-hero-visual img {
+    max-width: 430px;
+  }
+
+  .coworking-side-illustration img {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 767px) {
+  .coworking-hero {
+    padding-top: 88px;
+    padding-bottom: 20px;
+  }
+
+  .breadcrumb-custom {
+    font-size: 0.95rem;
+    flex-wrap: wrap;
+  }
+
+  .coworking-copy h1 {
+    font-size: 2.45rem;
+  }
+
+  .coworking-copy p {
+    font-size: 1rem;
+  }
+
+  .coworking-alert-box {
+    padding: 16px 18px;
+    font-size: 0.98rem;
+  }
+
+  .coworking-form-wrapper {
+    padding: 22px 18px;
+  }
+
+  .section-title h3,
+  .coworking-info-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-coworking-enviar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .coworking-copy h1 {
+    font-size: 2rem;
+  }
+
+  .search-coworking {
+    padding: 5px 6px 5px 12px;
+  }
+
+  .search-coworking input {
+    font-size: 0.92rem;
+  }
+
+  .coworking-hero-visual img {
+    max-width: 300px;
+  }
+
+  .coworking-form-wrapper {
+    padding: 18px 14px;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    padding: 12px 14px;
+    font-size: 0.96rem;
+  }
+}

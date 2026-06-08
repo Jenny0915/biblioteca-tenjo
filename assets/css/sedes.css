@@ -1,0 +1,394 @@
+/* =========================================================
+   SEDES
+   ========================================================= */
+
+.sedes-page {
+  background:
+    linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.96)),
+    url('../img/pqrs/bg-paper-texture.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+/* =========================
+   HERO
+   ========================= */
+.sedes-hero {
+  padding-top: 110px;
+  padding-bottom: 28px;
+}
+
+.sedes-topbar {
+  margin-bottom: 22px;
+}
+
+.breadcrumb-custom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: var(--color-neutral-600);
+}
+
+.breadcrumb-custom a {
+  text-decoration: none;
+  color: var(--color-accent-dark);
+}
+
+.breadcrumb-custom .current {
+  color: var(--color-neutral-700);
+}
+
+.sedes-hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 20px;
+  align-items: center;
+  min-height: 420px;
+}
+
+.sedes-copy h1 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 4rem;
+  line-height: 0.95;
+  margin-bottom: 18px;
+}
+
+.sedes-copy p {
+  font-size: 1.16rem;
+  color: var(--color-neutral-700);
+  max-width: 34ch;
+  margin-bottom: 18px;
+}
+
+.hero-accent-line {
+  width: 44px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--color-accent);
+}
+
+.sedes-hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 420px;
+  padding: 10px 0;
+}
+
+.sedes-hero-visual img {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: none;
+}
+
+/* =========================
+   INTRO
+   ========================= */
+.sedes-intro {
+  padding: 8px 0 24px;
+}
+
+.sedes-intro-box {
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(0,68,32,0.08);
+  border-radius: 22px;
+  padding: 24px 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.sedes-intro-box h2 {
+  font-family: var(--font-accent);
+  color: var(--color-primary);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.sedes-intro-box p {
+  margin: 0;
+  color: var(--color-neutral-700);
+  font-size: 1rem;
+}
+
+/* =========================
+   CARDS SEDES
+   ========================= */
+.sedes-grid-section {
+  padding: 6px 0 34px;
+}
+
+.sede-card {
+  height: 100%;
+  background: rgba(255,255,255,0.94);
+  border: 1px solid rgba(0,68,32,0.08);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.sede-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(0,68,32,0.14);
+}
+
+.sede-card-image {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  background: #f7f7f4;
+}
+
+.sede-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sede-card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.03), rgba(0,0,0,0.10));
+  pointer-events: none;
+}
+
+.sede-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  font-weight: 800;
+  background: var(--color-primary);
+  color: #fff;
+  z-index: 2;
+}
+
+.sede-badge-secondary {
+  background: var(--color-secondary);
+}
+
+.sede-badge-accent {
+  background: var(--color-accent-dark);
+  color: var(--color-primary-dark);
+}
+
+.sede-card-content {
+  padding: 22px 22px 24px;
+}
+
+.sede-card-content h3 {
+  font-family: var(--font-accent);
+  color: var(--color-primary);
+  font-size: 1.7rem;
+  line-height: 1.08;
+  margin-bottom: 8px;
+}
+
+.sede-card-content h4 {
+  font-family: var(--font-ui);
+  color: var(--color-secondary);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.sede-card-content p {
+  margin: 0;
+  color: var(--color-neutral-700);
+  font-size: 1rem;
+}
+
+/* =========================
+   BLOQUE DESTACADO
+   ========================= */
+.sedes-highlight {
+  padding: 10px 0 40px;
+}
+
+.sedes-highlight-box {
+  display: grid;
+  grid-template-columns: 140px 1fr auto;
+  gap: 22px;
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(244,239,230,0.95), rgba(250,247,240,0.92));
+  border: 1px solid rgba(0,68,32,0.10);
+  border-radius: 22px;
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.highlight-icons {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.highlight-copy h2 {
+  font-family: var(--font-accent);
+  color: var(--color-primary);
+  font-size: 2rem;
+  margin-bottom: 8px;
+  line-height: 1.15;
+}
+
+.highlight-copy p {
+  margin: 0;
+  color: var(--color-neutral-700);
+}
+
+.highlight-action {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* =========================
+   FOOTER SUPERIOR INTERNO
+   ========================= */
+.footer-recursos-interno {
+  padding-top: 24px;
+}
+
+.footer-wrapper-simple {
+  grid-template-columns: 0.8fr 1fr 1fr 0.8fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.footer-col-block {
+  text-align: left;
+}
+
+.footer-biblio-logo {
+  width: 95px;
+}
+
+.footer-col-block h4 {
+  font-family: var(--font-accent);
+  color: var(--color-primary);
+  font-size: 1.45rem;
+  margin-bottom: 12px;
+}
+
+.footer-col-block p {
+  margin-bottom: 8px;
+  color: var(--color-neutral-700);
+  font-size: 0.96rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  font-size: 1.8rem;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 992px) {
+  .sedes-hero {
+    padding-top: 96px;
+  }
+
+  .sedes-hero-content,
+  .sedes-highlight-box,
+  .footer-wrapper-simple {
+    grid-template-columns: 1fr;
+  }
+
+  .sedes-copy h1 {
+    font-size: 3rem;
+  }
+
+  .sedes-copy p {
+    max-width: 100%;
+  }
+
+  .sedes-hero-visual {
+    min-height: auto;
+  }
+
+  .sedes-hero-visual img {
+    max-width: 430px;
+  }
+
+  .highlight-action,
+  .footer-col-block {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .sedes-hero {
+    padding-top: 88px;
+    padding-bottom: 24px;
+  }
+
+  .sedes-copy h1 {
+    font-size: 2.45rem;
+  }
+
+  .sedes-copy p {
+    font-size: 1rem;
+  }
+
+  .sedes-intro-box {
+    padding: 20px 18px;
+  }
+
+  .sedes-intro-box h2 {
+    font-size: 1.65rem;
+  }
+
+  .sede-card-image {
+    height: 220px;
+  }
+
+  .sede-card-content {
+    padding: 18px 18px 20px;
+  }
+
+  .sede-card-content h3 {
+    font-size: 1.42rem;
+  }
+
+  .highlight-copy h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .sedes-hero-visual img {
+    max-width: 300px;
+  }
+
+  .sede-card-image {
+    height: 200px;
+  }
+
+  .highlight-action .btn {
+    width: 100%;
+  }
+}

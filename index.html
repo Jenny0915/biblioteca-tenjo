@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Pública Municipal</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header fixed-top">
+  <div class="container nav-wrapper">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="assets/img/logobiblio.png" alt="Biblioteca">
+      <div class="logo-text">
+        <strong>Biblioteca Municipal Isabel Murillo de Luque</strong>
+        <span>Tenjo - Cundinamarca</span>
+      </div>
+    </div>
+
+    <!-- BOTÓN HAMBURGUESA -->
+    <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" role="button" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- MENÚ -->
+    <nav class="nav-menu" id="nav-menu">
+      <a href="index.html" class="active" aria-current="page">Inicio</a>
+
+      <div class="nav-item-dropdown">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+          Servicios
+          <span class="nav-caret">▾</span>
+        </button>
+        <div class="nav-submenu">
+          <a href="servicios.html">Servicios</a>
+          <a href="coworking.html">Coworking</a>
+          <a href="documentacion.html">Documentación pública</a>
+          <a href="pqrs.html">PQRS</a>
+        </div>
+      </div>
+
+      <div class="nav-item-dropdown">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+          Actividades
+          <span class="nav-caret">▾</span>
+        </button>
+        <div class="nav-submenu">
+          <a href="actividades-transversales.html">Actividades transversales</a>
+          <a href="eventos.html">Eventos</a>
+        </div>
+      </div>
+
+      <div class="nav-item-dropdown">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+          Biblioteca
+          <span class="nav-caret">▾</span>
+        </button>
+        <div class="nav-submenu">
+          <a href="sedes.html">Sedes</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+      </div>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO CAROUSEL -->
+<section class="hero">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <div class="hero-slide" style="background-image:url('assets/img/banners/banner-1.jpg')">
+          <div class="overlay-gradient"></div>
+          <div class="container hero-content">
+            <h1>Descubre un mundo de conocimiento</h1>
+            <p>Accede a miles de libros, recursos y actividades en nuestra biblioteca</p>
+            <div class="buttons">
+              <a href="#" class="btn btn-main">Explorar Catálogo</a>
+              <a href="servicios.html" class="btn btn-light-custom">Ver Servicios</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image:url('assets/img/banners/banner-2.jpg')">
+          <div class="overlay-gradient"></div>
+          <div class="container hero-content">
+            <h1>Eventos y talleres culturales</h1>
+            <p>Participa en actividades educativas y recreativas</p>
+            <div class="buttons">
+              <a href="#" class="btn btn-main">Ver Eventos</a>
+              <a href="#" class="btn btn-light-custom">Agenda</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image:url('assets/img/banners/banner-3.jpg')">
+          <div class="overlay-gradient"></div>
+          <div class="container hero-content">
+            <h1>Recursos digitales disponibles</h1>
+            <p>Accede a plataformas educativas desde cualquier lugar</p>
+            <div class="buttons">
+              <a href="#" class="btn btn-main">Acceder</a>
+              <a href="#" class="btn btn-light-custom">Más Info</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card-feature">
+          <div class="icon-feature icon-koha">
+            <img src="assets/img/icons/koha.png" alt="Koha">
+          </div>
+          <h5>Koha</h5>
+          <p>Busca libros y recursos</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card-feature">
+          <div class="icon-feature icon-llave">
+            <img src="assets/img/icons/llave.png" alt="Servicios">
+          </div>
+          <h5>Libros</h5>
+          <p>Busca libros y espacios de coworking</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card-feature">
+          <div class="icon-feature icon-services">
+            <img src="assets/img/icons/services.png" alt="Servicios">
+          </div>
+          <h5>Servicios</h5>
+          <p>Conoce todos nuestros servicios</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BLOQUE INFORMATIVO ANTES DE NOVEDADES -->
+<section class="home-info home-info-primary">
+  <div class="container">
+    <div class="info-split">
+      <div class="info-media">
+        <img src="assets/img/home/home1.jpg" alt="Espacio de lectura y formación en la biblioteca">
+      </div>
+
+      <div class="info-content">
+        <span class="section-kicker">Biblioteca y comunidad</span>
+        <h2>Un espacio para descubrir, aprender y compartir</h2>
+        <p>
+          La Biblioteca Pública Municipal Isabel Murillo de Luque es un espacio orientado al acceso al conocimiento,
+          la promoción de la lectura y el fortalecimiento de procesos culturales y formativos para la comunidad.
+        </p>
+        <p>
+          En sus diferentes servicios y actividades se articulan recursos bibliográficos, acceso a contenidos,
+          acompañamiento a usuarios y experiencias de participación alrededor de la lectura y la cultura.
+        </p>
+
+        <div class="info-highlights">
+          <span>Lectura</span>
+          <span>Aprendizaje</span>
+          <span>Participación</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOVEDADES -->
+<section class="container novedades">
+
+  <div class="novedades-header">
+    <h4>Novedades</h4>
+    <a href="#" class="ver-mas">Ver más →</a>
+  </div>
+
+  <div class="books">
+
+    <div class="book-card">
+      <img src="assets/img/libros/libro1.png" alt="Libro destacado 1">
+    </div>
+
+    <div class="book-card">
+      <img src="assets/img/libros/libro2.png" alt="Libro destacado 2">
+    </div>
+
+    <div class="book-card">
+      <img src="assets/img/libros/libro3.png" alt="Libro destacado 3">
+    </div>
+
+    <div class="book-card">
+      <img src="assets/img/libros/libro4.png" alt="Libro destacado 4">
+    </div>
+
+    <div class="book-card">
+      <img src="assets/img/libros/libro5.png" alt="Libro destacado 5">
+    </div>
+
+    <div class="book-card">
+      <img src="assets/img/libros/libro6.png" alt="Libro destacado 6">
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BLOQUE 1 DESPUÉS DE NOVEDADES -->
+<section class="home-info home-info-secondary">
+  <div class="container">
+    <div class="info-split reverse">
+      <div class="info-content">
+        <span class="section-kicker">Programación y servicios</span>
+        <h2>Programas y actividades para la comunidad</h2>
+        <p>
+          La biblioteca promueve espacios orientados al fortalecimiento de la lectura, la escritura,
+          la oralidad y el acceso a experiencias formativas para distintos públicos de la comunidad.
+        </p>
+
+        <div class="info-points">
+          <div class="info-point">
+            <strong>Fomento de lectura</strong>
+            <span>Actividades orientadas al acercamiento al libro y la cultura escrita.</span>
+          </div>
+          <div class="info-point">
+            <strong>Formación y acompañamiento</strong>
+            <span>Espacios para el aprendizaje, la consulta y el uso de recursos disponibles.</span>
+          </div>
+          <div class="info-point">
+            <strong>Participación comunitaria</strong>
+            <span>Procesos que fortalecen el vínculo entre biblioteca, comunidad y territorio.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-media info-media-tall">
+        <img src="assets/img/home/home2.jpeg" alt="Actividades y programas de la biblioteca">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOQUE 2 DESPUÉS DE NOVEDADES -->
+<section class="home-invite">
+  <div class="container">
+    <div class="invite-card">
+      <div class="invite-visual">
+        <img src="assets/img/tigrilibro.png" alt="Mascota de la biblioteca">
+      </div>
+
+      <div class="invite-content">
+        <span class="section-kicker">Visítanos</span>
+        <h2>Un lugar para leer, consultar y acceder a recursos</h2>
+        <p>
+          La biblioteca ofrece un entorno orientado a la lectura, la consulta, el acceso a recursos digitales
+          y la participación en actividades que fortalecen el aprendizaje y la cultura en la comunidad.
+        </p>
+
+        <div class="info-highlights">
+          <span>Lectura y consulta</span>
+          <span>Recursos digitales</span>
+          <span>Actividades culturales</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECURSOS -->
+<section class="footer-recursos">
+
+  <div class="container footer-wrapper">
+
+    <!-- COLUMNA 1 -->
+    <div class="col-tigrillo">
+      <img src="assets/img/tigrillo.png" alt="Mascota biblioteca">
+    </div>
+
+    <!-- COLUMNA 2 -->
+    <div class="col-recursos">
+      <h2 class="titulo-recursos">Recursos Digitales</h2>
+
+      <div class="recursos-box">
+        <div class="recursos-icons">
+
+          <div class="item">
+            <div class="icon-box icon-ebook">
+              <img src="assets/img/icons/ebook.png" alt="E-Books">
+            </div>
+            <p>E-Books</p>
+          </div>
+
+          <div class="item">
+            <div class="icon-box icon-revista">
+              <img src="assets/img/icons/revista.png" alt="Revistas">
+            </div>
+            <p>Revistas</p>
+          </div>
+
+          <div class="item">
+            <div class="icon-box icon-papel">
+              <img src="assets/img/icons/papel.png" alt="Documentos Públicos">
+            </div>
+            <p>Documentos Públicos</p>
+          </div>
+
+        </div>
+      </div>
+
+      <button class="btn-acceso">Acceder a Recursos</button>
+    </div>
+
+    <!-- COLUMNA 3 -->
+    <div class="col-contacto">
+
+      <h4>Horario y Contacto</h4>
+
+      <p>📅 Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+      <p>📅 Sábado: 9:00 AM - 1:00 PM</p>
+
+      <hr>
+
+      <p>📍 Calle 125 Tenjo, Cundinamarca</p>
+      <p>📞 +57 125 456 7850</p>
+      <p>✉ contacto@biblioteca.com</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer class="footer-bottom">
+  <div class="footer-band">
+    <div class="container footer-bottom-content">
+
+      <div class="footer-left">
+        <img src="assets/img/logotenjo.png" alt="Escudo institucional" class="footer-shield">
+        <p>
+          <a href="#">Aviso Legal</a>
+          <span>|</span>
+          <a href="#">Política de Privacidad</a>
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <img src="assets/img/co.png" alt="Marca Colombia" class="footer-logos">
+        <img src="assets/img/culturablanco.png" alt="Logos institucionales" class="footer-logos">
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

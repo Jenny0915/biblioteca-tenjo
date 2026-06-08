@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de PQRS | Biblioteca Pública Municipal</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Londrina+Solid:wght@300;400;900&display=swap" rel="stylesheet">
+
+  <link href="assets/css/styles.css" rel="stylesheet">
+  <link href="assets/css/pqrs.css" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header fixed-top">
+    <div class="container nav-wrapper">
+
+      <div class="logo">
+        <img src="assets/img/logobiblio.png" alt="Biblioteca">
+        <div class="logo-text">
+          <strong>Biblioteca Municipal Isabel Murillo de Luque</strong>
+          <span>Tenjo - Cundinamarca</span>
+        </div>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+  <a href="index.html">Inicio</a>
+
+  <div class="nav-item-dropdown">
+    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+      Servicios
+      <span class="nav-caret">▾</span>
+    </button>
+    <div class="nav-submenu">
+      <a href="servicios.html">Servicios</a>
+      <a href="coworking.html">Coworking</a>
+      <a href="documentacion.html">Documentación pública</a>
+      <a href="pqrs.html" class="active" aria-current="page">PQRS</a>
+    </div>
+  </div>
+
+  <div class="nav-item-dropdown">
+    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+      Actividades
+      <span class="nav-caret">▾</span>
+    </button>
+    <div class="nav-submenu">
+      <a href="actividades-transversales.html">Actividades transversales</a>
+      <a href="eventos.html">Eventos</a>
+    </div>
+  </div>
+
+  <div class="nav-item-dropdown">
+    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+      Biblioteca
+      <span class="nav-caret">▾</span>
+    </button>
+    <div class="nav-submenu">
+      <a href="sedes.html">Sedes</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+    </div>
+  </header>
+
+  <main class="pqrs-page">
+
+    <section class="pqrs-hero">
+      <div class="container">
+
+        <div class="pqrs-topbar">
+          <div class="breadcrumb-custom">
+            <a href="index.html">Inicio</a>
+            <span>/</span>
+            <span class="current">Formulario de PQRSDF</span>
+          </div>
+
+          <form class="search-pqrs" role="search">
+            <input type="text" placeholder="Buscar en la biblioteca..." aria-label="Buscar en la biblioteca">
+            <button type="submit" aria-label="Buscar">🔍</button>
+          </form>
+        </div>
+
+        <div class="pqrs-hero-content">
+          <div class="pqrs-copy">
+            <h1>Formulario de PQRS</h1>
+            <p>
+              Envía tus peticiones, quejas, reclamos o sugerencias a la
+              Biblioteca Pública Municipal Isabel Murillo de Luque.
+            </p>
+            <p>
+              Responderemos a tu solicitud lo antes posible.
+            </p>
+
+            <div class="pqrs-alert-box">
+              Por favor diligencia el <strong>formulario</strong>. Los campos marcados con (*) son obligatorios.
+            </div>
+          </div>
+
+          <div class="pqrs-hero-visual">
+            <img src="assets/img/tigrillo.png" alt="Mascota de la biblioteca para PQRS">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="pqrs-form-section">
+      <div class="container">
+        <div class="pqrs-grid">
+
+          <aside class="pqrs-sidebar">
+            <div class="pqrs-contact-card">
+              <h2>Contacto de la Biblioteca</h2>
+
+              <div class="contact-line">
+                <span class="contact-icon contact-icon-localizacion">
+                  <img src="assets/img/icons/localizacion.png" alt="Ubicación">
+                </span>
+                <p>Calle 123, Tenjo, Cundinamarca</p>
+              </div>
+
+              <div class="contact-line">
+                <span class="contact-icon contact-icon-smartphone">
+                  <img src="assets/img/icons/smartphone.png" alt="Teléfono">
+                </span>
+                <p>+57 123 456 7890</p>
+              </div>
+
+              <div class="contact-line">
+                <span class="contact-icon contact-icon-correo">
+                  <img src="assets/img/icons/correo.png" alt="Correo">
+                </span>
+                <p>contacto@biblioteca.com</p>
+              </div>
+            </div>
+
+            <div class="pqrs-side-illustration">
+              <img src="assets/img/pqrs/solic2.jpeg" alt="Espacios">
+            </div>
+
+            <div class="pqrs-side-decoration">
+              <img src="assets/img/pqrs/solic1.jpeg" alt="Libros y lectura">
+            </div>
+          </aside>
+
+          <div class="pqrs-form-wrapper">
+            <form id="pqrsForm" class="pqrs-form" novalidate>
+
+              <div class="section-title">
+                <h3>Datos del Solicitante <span>*</span></h3>
+              </div>
+
+              <div class="form-group">
+                <label for="tipoSolicitante">Seleccione tú perfil <span>*</span></label>
+                <select id="tipoSolicitante" name="tipoSolicitante" required>
+                  <option value="">Selecciona una opción</option>
+                  <option value="ciudadano">Ciudadano</option>
+                  <option value="estudiante">Estudiante</option>
+                  <option value="docente">Docente</option>
+                  <option value="funcionario">Funcionario</option>
+                  <option value="otro">Otro</option>
+                </select>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="nombreCompleto">Nombre Completo <span>*</span></label>
+                <input type="text" id="nombreCompleto" name="nombreCompleto" placeholder="Nombre Completo" required>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-row two-cols-document">
+                <div class="form-group">
+                  <label for="tipoDocumento">Tipo de Documento <span>*</span></label>
+                  <select id="tipoDocumento" name="tipoDocumento" required>
+                    <option value="">Selecciona</option>
+                    <option value="cc">Cédula de ciudadanía</option>
+                    <option value="ti">Tarjeta de identidad</option>
+                    <option value="ce">Cédula de extranjería</option>
+                    <option value="pasaporte">Pasaporte</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                  <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="numeroDocumento">Número de Documento <span>*</span></label>
+                  <input type="text" id="numeroDocumento" name="numeroDocumento" placeholder="Documento" required>
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="correoPQRS">Correo Electrónico <span>*</span></label>
+                <input type="email" id="correoPQRS" name="correoPQRS" placeholder="Correo Electrónico" required>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="telefonoPQRS">Teléfono o Celular <span>*</span></label>
+                <input type="text" id="telefonoPQRS" name="telefonoPQRS" placeholder="Teléfono o Celular" required>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="section-title section-spaced">
+                <h3>Detalles de la Solicitud <span>*</span></h3>
+              </div>
+
+              <div class="form-group">
+                <label for="tipoPQRS">Tipo de PQRS <span>*</span></label>
+                <select id="tipoPQRS" name="tipoPQRS" required>
+                  <option value="">Selecciona una opción</option>
+                  <option value="peticion">Petición</option>
+                  <option value="queja">Queja</option>
+                  <option value="reclamo">Reclamo</option>
+                  <option value="sugerencia">Sugerencia</option>
+                </select>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="descripcionPQRS">Descripción <span>*</span></label>
+                <textarea id="descripcionPQRS" name="descripcionPQRS" rows="7" maxlength="1200" placeholder="Describe tu solicitud con el mayor detalle posible" required></textarea>
+                <div class="form-meta">
+                  <small class="error-message"></small>
+                  <small id="contadorDescripcion">0 / 1200</small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="archivoPQRS">Adjuntar archivo (opcional)</label>
+
+                <label for="archivoPQRS" class="file-dropzone" id="fileDropzone">
+                  <span class="file-title">📎 Arrastra tus archivos aquí o haz clic para adjuntar</span>
+                  <span class="file-subtitle">PDF, DOC, DOCX, XLS, XLSX, JPG, PNG hasta 8MB</span>
+                </label>
+
+                <input
+                  type="file"
+                  id="archivoPQRS"
+                  name="archivoPQRS"
+                  accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png"
+                  hidden
+                >
+
+                <div id="fileInfo" class="file-info"></div>
+                <small class="error-message file-error"></small>
+              </div>
+
+              <div class="form-check-custom">
+                <input type="checkbox" id="politicaPQRS" required>
+                <label for="politicaPQRS">
+                  Acepto la política de tratamiento de datos.
+                  <a href="#" target="_blank" rel="noopener noreferrer">Consulte aquí.</a>
+                </label>
+              </div>
+              <small class="error-message checkbox-error"></small>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-pqrs-enviar">Enviar Solicitud</button>
+              </div>
+
+              <div id="formStatus" class="form-status" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <section class="footer-recursos footer-recursos-interno">
+    <div class="container">
+      <div class="footer-wrapper footer-wrapper-simple">
+
+        <div class="footer-col-block">
+          <img src="assets/img/logobiblio.png" alt="Biblioteca" class="footer-biblio-logo">
+        </div>
+
+        <div class="footer-col-block">
+          <h4>Horario de atención</h4>
+          <p>🗓️ Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+          <p>🗓️ Sábado: 9:00 AM - 1:00 PM</p>
+        </div>
+
+        <div class="footer-col-block">
+          <h4>Contáctanos</h4>
+          <p>📍 Calle 125, Tenjo, Cundinamarca</p>
+          <p>📞 +57 123 456 7850</p>
+          <p>✉️ contacto@biblioteca.com</p>
+        </div>
+
+        <div class="footer-col-block">
+          <h4>Síguenos</h4>
+          <div class="social-icons">
+            <span>📘</span>
+            <span>📷</span>
+            <span>▶️</span>
+            <span>🟢</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-bottom">
+    <div class="footer-band">
+      <div class="container footer-bottom-content">
+
+        <div class="footer-left">
+          <img src="assets/img/logotenjo.png" alt="Escudo institucional" class="footer-shield">
+          <p>
+            <a href="#">Aviso Legal</a>
+            <span>|</span>
+            <a href="#">Política de Privacidad</a>
+          </p>
+        </div>
+
+        <div class="footer-right">
+          <img src="assets/img/co.png" alt="Marca Colombia" class="footer-logos">
+          <img src="assets/img/culturablanco.png" alt="Logos institucionales" class="footer-logos">
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/pqrs.js"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva de Coworking | Biblioteca Pública Municipal</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Londrina+Solid:wght@300;400;900&display=swap" rel="stylesheet">
+
+  <link href="assets/css/styles.css" rel="stylesheet">
+  <link href="assets/css/coworking.css" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header fixed-top">
+    <div class="container nav-wrapper">
+
+      <div class="logo">
+        <img src="assets/img/logobiblio.png" alt="Biblioteca">
+        <div class="logo-text">
+          <strong>Biblioteca Municipal Isabel Murillo de Luque</strong>
+          <span>Tenjo - Cundinamarca</span>
+        </div>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+  <a href="index.html">Inicio</a>
+
+  <div class="nav-item-dropdown">
+    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+      Servicios
+      <span class="nav-caret">▾</span>
+    </button>
+    <div class="nav-submenu">
+      <a href="servicios.html">Servicios</a>
+      <a href="coworking.html" class="active" aria-current="page">Coworking</a>
+      <a href="documentacion.html">Documentación pública</a>
+      <a href="pqrs.html">PQRS</a>
+    </div>
+  </div>
+
+  <div class="nav-item-dropdown">
+    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+      Actividades
+      <span class="nav-caret">▾</span>
+    </button>
+    <div class="nav-submenu">
+      <a href="actividades-transversales.html">Actividades transversales</a>
+      <a href="eventos.html">Eventos</a>
+    </div>
+  </div>
+
+  <div class="nav-item-dropdown">
+    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+      Biblioteca
+      <span class="nav-caret">▾</span>
+    </button>
+    <div class="nav-submenu">
+      <a href="sedes.html">Sedes</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+    </div>
+  </header>
+
+  <main class="coworking-page">
+
+    <section class="coworking-hero">
+      <div class="container">
+
+        <div class="coworking-topbar">
+          <div class="breadcrumb-custom">
+            <a href="index.html">Inicio</a>
+            <span>/</span>
+            <a href="servicios.html">Servicios</a>
+            <span>/</span>
+            <span class="current">Reserva de Coworking</span>
+          </div>
+
+          <form class="search-coworking" role="search">
+            <input type="text" placeholder="Buscar en la biblioteca..." aria-label="Buscar en la biblioteca">
+            <button type="submit" aria-label="Buscar">🔍</button>
+          </form>
+        </div>
+
+        <div class="coworking-hero-content">
+          <div class="coworking-copy">
+            <h1>Reserva tu espacio de coworking</h1>
+            <p>
+              Solicita tu reserva para estudiar, trabajar, reunirte o desarrollar
+              proyectos en un entorno cómodo, tranquilo y pensado para la comunidad.
+            </p>
+
+            <div class="coworking-alert-box">
+              Completa el <strong>formulario de reserva</strong>. Una vez recibida tu solicitud,
+              revisaremos la disponibilidad del espacio y te confirmaremos la asignación.
+            </div>
+          </div>
+
+          <div class="coworking-hero-visual">
+            <img src="assets/img/coworking/tigricow.png" alt="Mascota de la biblioteca en coworking">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="coworking-form-section">
+      <div class="container">
+        <div class="coworking-grid">
+
+          <aside class="coworking-sidebar">
+            <div class="coworking-info-card">
+              <h2>Información del espacio</h2>
+
+              <div class="coworking-line">
+                <span class="coworking-icon">🪑</span>
+                <p>Espacios disponibles para estudio, trabajo individual y reuniones pequeñas.</p>
+              </div>
+
+              <div class="coworking-line">
+                <span class="coworking-icon">🕘</span>
+                <p>Lunes a viernes: 8:00 AM - 6:00 PM / Sábado: 9:00 AM - 1:00 PM.</p>
+              </div>
+
+              <div class="coworking-line">
+                <span class="coworking-icon">📍</span>
+                <p>Biblioteca Municipal Isabel Murillo de Luque, Tenjo - Cundinamarca.</p>
+              </div>
+
+              <div class="coworking-line">
+                <span class="coworking-icon">📩</span>
+                <p>La reserva está sujeta a disponibilidad y validación previa.</p>
+              </div>
+            </div>
+
+            <div class="coworking-side-illustration">
+              <img src="assets/img/services/service1.JPG" alt="Espacio de trabajo en biblioteca">
+            </div>
+          </aside>
+
+          <div class="coworking-form-wrapper">
+            <form class="coworking-form" novalidate>
+
+              <div class="section-title">
+                <h3>Datos del solicitante <span>*</span></h3>
+              </div>
+
+              <div class="form-group">
+                <label for="nombreCoworking">Nombre completo <span>*</span></label>
+                <input type="text" id="nombreCoworking" name="nombreCoworking" placeholder="Tu nombre y apellidos" required>
+                <small class="error-message"></small>
+              </div>
+
+              <div class="form-row two-cols">
+                <div class="form-group">
+                  <label for="correoCoworking">Correo electrónico <span>*</span></label>
+                  <input type="email" id="correoCoworking" name="correoCoworking" placeholder="Tu correo electrónico" required>
+                  <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="telefonoCoworking">Teléfono o celular <span>*</span></label>
+                  <input type="text" id="telefonoCoworking" name="telefonoCoworking" placeholder="Tu teléfono o celular" required>
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="section-title section-spaced">
+                <h3>Datos de la reserva <span>*</span></h3>
+              </div>
+
+              <div class="form-row two-cols">
+                <div class="form-group">
+                  <label for="fechaReserva">Fecha de reserva <span>*</span></label>
+                  <input type="date" id="fechaReserva" name="fechaReserva" required>
+                  <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="horarioReserva">Horario solicitado <span>*</span></label>
+                  <select id="horarioReserva" name="horarioReserva" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="8-10">8:00 AM - 10:00 AM</option>
+                    <option value="10-12">10:00 AM - 12:00 PM</option>
+                    <option value="12-2">12:00 PM - 2:00 PM</option>
+                    <option value="2-4">2:00 PM - 4:00 PM</option>
+                    <option value="4-6">4:00 PM - 6:00 PM</option>
+                  </select>
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="form-row two-cols">
+                <div class="form-group">
+                  <label for="tipoUso">Tipo de uso <span>*</span></label>
+                  <select id="tipoUso" name="tipoUso" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="estudio">Estudio individual</option>
+                    <option value="trabajo">Trabajo</option>
+                    <option value="reunion">Reunión</option>
+                    <option value="proyecto">Proyecto académico</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                  <small class="error-message"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="cantidadPersonas">Cantidad de personas <span>*</span></label>
+                  <select id="cantidadPersonas" name="cantidadPersonas" required>
+                    <option value="">Selecciona</option>
+                    <option value="1">1 persona</option>
+                    <option value="2">2 personas</option>
+                    <option value="3">3 personas</option>
+                    <option value="4">4 personas</option>
+                    <option value="5">5 personas o más</option>
+                  </select>
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="detalleReserva">Descripción o necesidad del espacio <span>*</span></label>
+                <textarea id="detalleReserva" name="detalleReserva" rows="6" maxlength="800" placeholder="Cuéntanos para qué necesitas el espacio y cualquier requerimiento importante" required></textarea>
+                <div class="form-meta">
+                  <small class="error-message"></small>
+                  <small>0 / 800</small>
+                </div>
+              </div>
+
+              <div class="form-check-custom">
+                <input type="checkbox" id="politicaCoworking" required>
+                <label for="politicaCoworking">
+                  Acepto la política de tratamiento de datos.
+                  <a href="#" target="_blank" rel="noopener noreferrer">Consulte aquí.</a>
+                </label>
+              </div>
+              <small class="error-message checkbox-error"></small>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-coworking-enviar">Enviar Solicitud</button>
+              </div>
+
+              <div class="form-status" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <section class="footer-recursos footer-recursos-interno">
+    <div class="container">
+      <div class="footer-wrapper footer-wrapper-simple">
+
+        <div class="footer-col-block">
+          <img src="assets/img/logobiblio.png" alt="Biblioteca" class="footer-biblio-logo">
+        </div>
+
+        <div class="footer-col-block">
+          <h4>Horario de atención</h4>
+          <p>🗓️ Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+          <p>🗓️ Sábado: 9:00 AM - 1:00 PM</p>
+        </div>
+
+        <div class="footer-col-block">
+          <h4>Contáctanos</h4>
+          <p>📍 Calle 125, Tenjo, Cundinamarca</p>
+          <p>📞 +57 123 456 7850</p>
+          <p>✉️ contacto@biblioteca.com</p>
+        </div>
+
+        <div class="footer-col-block">
+          <h4>Síguenos</h4>
+          <div class="social-icons">
+            <span>📘</span>
+            <span>📷</span>
+            <span>▶️</span>
+            <span>🟢</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-bottom">
+    <div class="footer-band">
+      <div class="container footer-bottom-content">
+
+        <div class="footer-left">
+          <img src="assets/img/logotenjo.png" alt="Escudo institucional" class="footer-shield">
+          <p>
+            <a href="#">Aviso Legal</a>
+            <span>|</span>
+            <a href="#">Política de Privacidad</a>
+          </p>
+        </div>
+
+        <div class="footer-right">
+          <img src="assets/img/co.png" alt="Marca Colombia" class="footer-logos">
+          <img src="assets/img/culturablanco.png" alt="Logos institucionales" class="footer-logos">
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

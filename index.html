@@ -6,6 +6,7 @@
   <title>Biblioteca Pública Municipal</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="assets/css/styles.css" rel="stylesheet">
 </head>
 
@@ -18,7 +19,7 @@
     <div class="logo">
       <img src="assets/img/logobiblio.png" alt="Biblioteca">
       <div class="logo-text">
-        <strong>Biblioteca Municipal Isabel Murillo de Luque</strong>
+        <strong>Biblioteca Pública Municipal Isabel Murillo de Luque</strong>
         <span>Tenjo - Cundinamarca</span>
       </div>
     </div>
@@ -31,7 +32,7 @@
     </div>
 
     <!-- MENÚ -->
-    <nav class="nav-menu" id="nav-menu">
+        <nav class="nav-menu" id="nav-menu">
       <a href="index.html" class="active" aria-current="page">Inicio</a>
 
       <div class="nav-item-dropdown">
@@ -39,22 +40,14 @@
           Servicios
           <span class="nav-caret">▾</span>
         </button>
-        <div class="nav-submenu">
-          <a href="servicios.html">Servicios</a>
-          <a href="coworking.html">Coworking</a>
-          <a href="documentacion.html">Documentación pública</a>
-          <a href="pqrs.html">PQRSDF</a>
-        </div>
-      </div>
 
-      <div class="nav-item-dropdown">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
-          Actividades
-          <span class="nav-caret">▾</span>
-        </button>
         <div class="nav-submenu">
-          <a href="actividades-transversales.html">Actividades transversales</a>
+          <a href="servicios.html">Servicios Básicos</a>
+          <a href="actividades-transversales.html">Actividades Transversales</a>
+          <a href="programas.html">Programas Bibliotecarios</a>
           <a href="eventos.html">Eventos</a>
+          <a href="coworking.html">Solicitud Espacios</a>
+          <a href="pqrs.html">PQRSDF</a>
         </div>
       </div>
 
@@ -63,15 +56,40 @@
           Biblioteca
           <span class="nav-caret">▾</span>
         </button>
+
         <div class="nav-submenu">
           <a href="sedes.html">Sedes</a>
+          <a href="documentacion.html">Documentación Pública</a>
+          <a href="equipo.html">Equipo</a>
           <a href="contacto.html">Contacto</a>
         </div>
       </div>
+
+      <a href="material-digital.html">Material Digital</a>
     </nav>
 
   </div>
 </header>
+
+<!-- REDES SOCIALES FLOTANTES -->
+<aside class="social-floating" aria-label="Redes sociales de la Biblioteca">
+  <a href="#" class="social-floating-link social-facebook" aria-label="Facebook" title="Facebook">
+    <i class="bi bi-facebook" aria-hidden="true"></i>
+  </a>
+
+  <a href="#" class="social-floating-link social-instagram" aria-label="Instagram" title="Instagram">
+    <i class="bi bi-instagram" aria-hidden="true"></i>
+  </a>
+
+  <a href="#" class="social-floating-link social-youtube" aria-label="YouTube" title="YouTube">
+    <i class="bi bi-youtube" aria-hidden="true"></i>
+  </a>
+
+  <a href="#" class="social-floating-link social-whatsapp" aria-label="WhatsApp" title="WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </a>
+</aside>
+
 
 <!-- HERO CAROUSEL -->
 <section class="hero">
@@ -84,7 +102,7 @@
           <div class="overlay-gradient"></div>
           <div class="container hero-content">
             <h1>Descubre un mundo de conocimiento</h1>
-            <p>Accede a miles de libros, recursos y actividades en nuestra biblioteca</p>
+            <p>Accede a miles de libros, recursos y actividades en nuestra biblioteca.</p>
             <div class="buttons">
               <a href="#" class="btn btn-main">Explorar Catálogo</a>
               <a href="servicios.html" class="btn btn-light-custom">Ver Servicios</a>
@@ -98,10 +116,10 @@
           <div class="overlay-gradient"></div>
           <div class="container hero-content">
             <h1>Eventos y talleres culturales</h1>
-            <p>Participa en actividades educativas y recreativas</p>
+            <p>Participa en actividades educativas, culturales y recreativas dirigidas a diferentes públicos de la comunidad.</p>
             <div class="buttons">
-              <a href="#" class="btn btn-main">Ver Eventos</a>
-              <a href="#" class="btn btn-light-custom">Agenda</a>
+              <a href="eventos.html" class="btn btn-main">Ver Eventos</a>
+              <a href="#calendario-eventos" class="btn btn-light-custom">Agenda</a>
             </div>
           </div>
         </div>
@@ -112,10 +130,10 @@
           <div class="overlay-gradient"></div>
           <div class="container hero-content">
             <h1>Recursos digitales disponibles</h1>
-            <p>Accede a plataformas educativas desde cualquier lugar</p>
+            <p>Consulta materiales y plataformas de apoyo para la lectura, el aprendizaje y la investigación desde cualquier lugar.</p>
             <div class="buttons">
-              <a href="#" class="btn btn-main">Acceder</a>
-              <a href="#" class="btn btn-light-custom">Más Info</a>
+              <a href="material-digital.html" class="btn btn-main">Acceder</a>
+              <a href="servicios.html" class="btn btn-light-custom">Más Info</a>
             </div>
           </div>
         </div>
@@ -141,13 +159,15 @@
       </div>
 
       <div class="col-md-4">
-        <div class="card-feature">
-          <div class="icon-feature icon-llave">
-            <img src="assets/img/icons/llave.png" alt="Servicios">
+        <a href="material-digital.html" class="feature-link" aria-label="Ir a Material Digital">
+          <div class="card-feature">
+            <div class="icon-feature icon-llave">
+              <img src="assets/img/icons/llave.png" alt="Material digital">
+            </div>
+            <h5>Material digital</h5>
+            <p>Consulta contenidos y recursos digitales</p>
           </div>
-          <h5>Libros</h5>
-          <p>Busca libros y espacios de coworking</p>
-        </div>
+        </a>
       </div>
 
       <div class="col-md-4">
@@ -164,7 +184,7 @@
   </div>
 </section>
 
-<!-- BLOQUE INFORMATIVO ANTES DE NOVEDADES -->
+<!-- BLOQUE INFORMATIVO -->
 <section class="home-info home-info-primary">
   <div class="container">
     <div class="info-split">
@@ -176,12 +196,15 @@
         <span class="section-kicker">Biblioteca y comunidad</span>
         <h2>Un espacio para descubrir, aprender y compartir</h2>
         <p>
-          La Biblioteca Pública Municipal Isabel Murillo de Luque es un espacio orientado al acceso al conocimiento,
-          la promoción de la lectura y el fortalecimiento de procesos culturales y formativos para la comunidad.
+          La Biblioteca Pública Municipal Isabel Murillo de Luque ha crecido al ritmo del municipio,
+          acompañando sus transformaciones y sosteniendo, en medio de todo, un lugar para la palabra.
+          Lo que empezó como un espacio de consulta se ha convertido en un punto de encuentro donde
+          la lectura dialoga con la memoria, la educación y la vida cotidiana.
         </p>
         <p>
-          En sus diferentes servicios y actividades se articulan recursos bibliográficos, acceso a contenidos,
-          acompañamiento a usuarios y experiencias de participación alrededor de la lectura y la cultura.
+          Hoy, la biblioteca no se limita a sus paredes: se extiende hacia veredas, parques e instituciones,
+          llevando libros, conversaciones y experiencias a donde hacen falta. Más que un edificio,
+          es una red viva que conecta personas, historias y formas de aprender.
         </p>
 
         <div class="info-highlights">
@@ -194,45 +217,140 @@
   </div>
 </section>
 
-<!-- NOVEDADES -->
+<!-- RECOMENDACIONES LITERARIAS -->
 <section class="container novedades">
 
   <div class="novedades-header">
-    <h4>Novedades</h4>
-    <a href="#" class="ver-mas">Ver más →</a>
+    <h4>Recomendaciones literarias</h4>
+    <a href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer" class="ver-mas">Ver más →</a>
   </div>
 
   <div class="books">
 
-    <div class="book-card">
-      <img src="assets/img/libros/libro1.png" alt="Libro destacado 1">
-    </div>
+    <a href="https://openlibrary.org/books/OL9175804M/El_Principito" target="_blank" rel="noopener noreferrer" class="book-card" aria-label="Consultar El Principito">
+      <img src="https://covers.openlibrary.org/b/olid/OL9175804M-L.jpg" alt="Portada de El Principito" loading="lazy">
+    </a>
 
-    <div class="book-card">
-      <img src="assets/img/libros/libro2.png" alt="Libro destacado 2">
-    </div>
+    <a href="https://openlibrary.org/books/OL23961914M/Cien_a%C3%B1os_de_soledad" target="_blank" rel="noopener noreferrer" class="book-card" aria-label="Consultar Cien años de soledad">
+      <img src="https://covers.openlibrary.org/b/olid/OL23961914M-L.jpg" alt="Portada de Cien años de soledad" loading="lazy">
+    </a>
 
-    <div class="book-card">
-      <img src="assets/img/libros/libro3.png" alt="Libro destacado 3">
-    </div>
+    <a href="https://openlibrary.org/books/OL26316477M/Momo" target="_blank" rel="noopener noreferrer" class="book-card" aria-label="Consultar Momo">
+      <img src="https://covers.openlibrary.org/b/olid/OL26316477M-L.jpg" alt="Portada de Momo" loading="lazy">
+    </a>
 
-    <div class="book-card">
-      <img src="assets/img/libros/libro4.png" alt="Libro destacado 4">
-    </div>
+    <a href="https://openlibrary.org/books/OL450324M/Don_Quijote_de_la_Mancha" target="_blank" rel="noopener noreferrer" class="book-card" aria-label="Consultar Don Quijote de la Mancha">
+      <img src="https://covers.openlibrary.org/b/olid/OL450324M-L.jpg" alt="Portada de Don Quijote de la Mancha" loading="lazy">
+    </a>
 
-    <div class="book-card">
-      <img src="assets/img/libros/libro5.png" alt="Libro destacado 5">
-    </div>
+    <a href="https://openlibrary.org/books/OL1631053M/La_vor%C3%A1gine" target="_blank" rel="noopener noreferrer" class="book-card" aria-label="Consultar La vorágine">
+      <img src="https://covers.openlibrary.org/b/olid/OL1631053M-L.jpg" alt="Portada de La vorágine" loading="lazy">
+    </a>
 
-    <div class="book-card">
-      <img src="assets/img/libros/libro6.png" alt="Libro destacado 6">
-    </div>
+    <a href="https://openlibrary.org/books/OL9178376M/Mar%C3%ADa" target="_blank" rel="noopener noreferrer" class="book-card" aria-label="Consultar María">
+      <img src="https://covers.openlibrary.org/b/olid/OL9178376M-L.jpg" alt="Portada de María" loading="lazy">
+    </a>
 
   </div>
 
 </section>
 
-<!-- BLOQUE 1 DESPUÉS DE NOVEDADES -->
+<!-- CALENDARIO DE EVENTOS -->
+<section class="calendar-section" id="calendario-eventos">
+  <div class="container">
+
+    <div class="calendar-heading">
+      <span class="section-kicker">Agenda cultural</span>
+      <h2>Calendario de eventos</h2>
+      <p>Consulta las actividades programadas y filtra la información por nombre, categoría o rango de fechas.</p>
+    </div>
+
+    <form class="calendar-filters" id="calendarFilters">
+      <div class="calendar-field">
+        <label for="eventSearch">Buscar evento</label>
+        <input type="search" id="eventSearch" placeholder="Nombre del evento">
+      </div>
+
+      <div class="calendar-field">
+        <label for="eventCategory">Categoría del evento</label>
+        <select id="eventCategory">
+          <option value="">Todas</option>
+          <option value="lectura">Lectura</option>
+          <option value="infantil">Infantil</option>
+          <option value="cultura">Cultura</option>
+        </select>
+      </div>
+
+      <div class="calendar-field">
+        <label for="eventDateFrom">Fecha desde</label>
+        <input type="date" id="eventDateFrom">
+      </div>
+
+      <div class="calendar-field">
+        <label for="eventDateTo">Fecha hasta</label>
+        <input type="date" id="eventDateTo">
+      </div>
+
+      <button type="submit" class="calendar-search-btn">Buscar</button>
+    </form>
+
+    <div class="calendar-grid" id="calendarGrid">
+
+      <article class="calendar-card" data-title="Aventuras del Tigrillo Lector" data-category="infantil" data-date="2026-08-01">
+        <div class="calendar-card-image">
+          <img src="assets/img/banners/banner-1.jpg" alt="Aventuras del Tigrillo Lector" loading="lazy">
+          <div class="calendar-date">
+            <span>AGO</span>
+            <strong>01</strong>
+          </div>
+        </div>
+        <div class="calendar-card-body">
+          <span class="calendar-category">Infantil</span>
+          <h3>Aventuras del Tigrillo Lector</h3>
+          <p>Lectura en familia, juego y exploración para niños y niñas de primera infancia.</p>
+          <a href="actividades-transversales.html">Conocer más</a>
+        </div>
+      </article>
+
+      <article class="calendar-card" data-title="Lectura sin etiquetas" data-category="lectura" data-date="2026-08-18">
+        <div class="calendar-card-image">
+          <img src="assets/img/banners/banner-2.JPG" alt="Lectura sin etiquetas" loading="lazy">
+          <div class="calendar-date">
+            <span>AGO</span>
+            <strong>18</strong>
+          </div>
+        </div>
+        <div class="calendar-card-body">
+          <span class="calendar-category">Lectura</span>
+          <h3>Lectura sin etiquetas</h3>
+          <p>Un encuentro para conversar sin moldes y explorar distintas voces, géneros y perspectivas.</p>
+          <a href="actividades-transversales.html">Conocer más</a>
+        </div>
+      </article>
+
+      <article class="calendar-card" data-title="Encuentro cultural en la biblioteca" data-category="cultura" data-date="2026-08-22">
+        <div class="calendar-card-image">
+          <img src="assets/img/banners/banner-3.jpg" alt="Encuentro cultural en la biblioteca" loading="lazy">
+          <div class="calendar-date">
+            <span>AGO</span>
+            <strong>22</strong>
+          </div>
+        </div>
+        <div class="calendar-card-body">
+          <span class="calendar-category">Cultura</span>
+          <h3>Encuentro cultural en la biblioteca</h3>
+          <p>Un espacio de participación comunitaria alrededor de la lectura, la memoria y el territorio.</p>
+          <a href="eventos.html">Conocer más</a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="calendar-empty" id="calendarEmpty" hidden>No se encontraron eventos con los filtros seleccionados.</p>
+  </div>
+</section>
+
+<!-- PROGRAMAS Y ACTIVIDADES -->
 <section class="home-info home-info-secondary">
   <div class="container">
     <div class="info-split reverse">
@@ -240,18 +358,19 @@
         <span class="section-kicker">Programación y servicios</span>
         <h2>Programas y actividades para la comunidad</h2>
         <p>
-          La biblioteca promueve espacios orientados al fortalecimiento de la lectura, la escritura,
-          la oralidad y el acceso a experiencias formativas para distintos públicos de la comunidad.
+          Nuestra biblioteca desarrolla programas y actividades que promueven la lectura, la escritura,
+          la oralidad y el aprendizaje. Cada propuesta busca generar experiencias significativas para
+          públicos de todas las edades y fortalecer el encuentro entre la comunidad y la biblioteca.
         </p>
 
         <div class="info-points">
           <div class="info-point">
             <strong>Fomento de lectura</strong>
-            <span>Actividades orientadas al acercamiento al libro y la cultura escrita.</span>
+            <span>Experiencias que acercan a la comunidad al libro, la lectura y la palabra.</span>
           </div>
           <div class="info-point">
-            <strong>Formación y acompañamiento</strong>
-            <span>Espacios para el aprendizaje, la consulta y el uso de recursos disponibles.</span>
+            <strong>Formación y aprendizaje</strong>
+            <span>Espacios para aprender, compartir saberes y descubrir nuevas formas de conocimiento.</span>
           </div>
           <div class="info-point">
             <strong>Participación comunitaria</strong>
@@ -267,102 +386,239 @@
   </div>
 </section>
 
-<!-- BLOQUE 2 DESPUÉS DE NOVEDADES -->
+<!-- SEDES -->
+<!-- SEDES DE LA BIBLIOTECA -->
 <section class="home-invite">
   <div class="container">
-    <div class="invite-card">
-      <div class="invite-visual">
-        <img src="assets/img/tigrilibro.png" alt="Mascota de la biblioteca">
-      </div>
 
-      <div class="invite-content">
+    <div class="sedes-home-section">
+
+      <div class="sedes-home-heading">
         <span class="section-kicker">Visítanos</span>
-        <h2>Un lugar para leer, consultar y acceder a recursos</h2>
+        <h2>Una biblioteca presente en el territorio</h2>
         <p>
-          La biblioteca ofrece un entorno orientado a la lectura, la consulta, el acceso a recursos digitales
-          y la participación en actividades que fortalecen el aprendizaje y la cultura en la comunidad.
+          Conoce las sedes y espacios desde los cuales acercamos la lectura,
+          la cultura y el conocimiento a diferentes sectores de la comunidad.
         </p>
-
-        <div class="info-highlights">
-          <span>Lectura y consulta</span>
-          <span>Recursos digitales</span>
-          <span>Actividades culturales</span>
-        </div>
       </div>
+
+      <div class="sedes-home-grid">
+
+        <article class="sede-home-card sede-home-principal">
+          <div class="sede-home-card-header">
+            <div class="sede-home-badge">
+              <span class="sede-home-icon"><i class="bi bi-building" aria-hidden="true"></i></span>
+              <span>Sede principal</span>
+            </div>
+          </div>
+
+          <h3>Biblioteca Pública Municipal Isabel Murillo de Luque</h3>
+          <div class="sede-home-location">Centro Cultural Nhora Matallana</div>
+
+          <p>
+            El punto de partida: un espacio abierto para leer, investigar,
+            encontrarse y participar en la vida cultural del municipio.
+          </p>
+        </article>
+
+        <article class="sede-home-card sede-home-rural">
+          <div class="sede-home-card-header">
+            <div class="sede-home-badge">
+              <span class="sede-home-icon"><i class="bi bi-signpost-split-fill" aria-hidden="true"></i></span>
+              <span>Sede rural itinerante</span>
+            </div>
+          </div>
+
+          <h3>Biblioteca Rural Itinerante (BRI) de La Punta</h3>
+          <div class="sede-home-location">Vive Digital, estación de policía de La Punta</div>
+
+          <p>
+            Un nodo cercano que acerca los servicios bibliotecarios a la
+            comunidad, facilitando el acceso al conocimiento en el territorio.
+          </p>
+        </article>
+
+        <article class="sede-home-card sede-home-rural">
+          <div class="sede-home-card-header">
+            <div class="sede-home-badge">
+              <span class="sede-home-icon"><i class="bi bi-tree-fill" aria-hidden="true"></i></span>
+              <span>Sede rural</span>
+            </div>
+          </div>
+
+          <h3>Biblioteca Rural Itinerante de Churuguaco Alto</h3>
+          <div class="sede-home-location">Escuela de Churuguaco Alto</div>
+
+          <p>
+            Un espacio que articula la lectura con la vida rural, fortaleciendo
+            procesos educativos y comunitarios desde la escuela.
+          </p>
+        </article>
+
+        <article class="sede-home-card sede-home-alterna">
+          <div class="sede-home-card-header">
+            <div class="sede-home-badge">
+              <span class="sede-home-icon"><i class="bi bi-house-door-fill" aria-hidden="true"></i></span>
+              <span>Sede alterna</span>
+            </div>
+          </div>
+
+          <h3>Biblioteca Pública Municipal Isabel Murillo de Luque – Casa 13</h3>
+          <div class="sede-home-location">Espacio complementario</div>
+
+          <p>
+            Un lugar alterno que amplía las posibilidades de encuentro,
+            creación y circulación de saberes.
+          </p>
+        </article>
+
+      </div>
+
+      <div class="sedes-home-action">
+        <a href="sedes.html" class="btn btn-main">Conocer todas las sedes</a>
+      </div>
+
     </div>
+
   </div>
 </section>
 
-<!-- RECURSOS -->
-<section class="footer-recursos">
+<!-- HORARIO Y CONTACTO -->
+<section class="footer-recursos footer-contact-home">
+  <div class="container">
 
-  <div class="container footer-wrapper">
+    <div class="contact-home-layout">
 
-    <!-- COLUMNA 1 -->
-    <div class="col-tigrillo">
-      <img src="assets/img/tigrillo.png" alt="Mascota biblioteca">
-    </div>
+      <div class="contact-home-mascot">
+        <img
+          src="assets/img/tigrillo.png"
+          alt="Tigrillo, mascota de la Biblioteca Pública Municipal"
+        >
+      </div>
 
-    <!-- COLUMNA 2 -->
-    <div class="col-recursos">
-      <h2 class="titulo-recursos">Recursos Digitales</h2>
+      <div class="contact-home-card">
 
-      <div class="recursos-box">
-        <div class="recursos-icons">
-
-          <div class="item">
-            <div class="icon-box icon-ebook">
-              <img src="assets/img/icons/ebook.png" alt="E-Books">
-            </div>
-            <p>E-Books</p>
+        <div class="contact-home-header">
+          <div>
+            <span class="section-kicker">Información institucional</span>
+            <h2>Horario y contacto</h2>
           </div>
 
-          <div class="item">
-            <div class="icon-box icon-revista">
-              <img src="assets/img/icons/revista.png" alt="Revistas">
+          <p>
+            Consulta nuestros horarios de atención y comunícate con la
+            biblioteca mediante los canales institucionales.
+          </p>
+        </div>
+
+        <div class="contact-home-grid">
+
+          <div class="contact-home-column">
+            <div class="contact-column-heading">
+              <span class="contact-column-icon"><i class="bi bi-clock-fill" aria-hidden="true"></i></span>
+
+              <div>
+                <small>Atención al público</small>
+                <h3>Horarios de la biblioteca</h3>
+              </div>
             </div>
-            <p>Revistas</p>
+
+            <div class="contact-compact-list">
+
+              <div class="contact-compact-item">
+                <span class="contact-item-icon"><i class="bi bi-calendar3" aria-hidden="true"></i></span>
+
+                <div>
+                  <strong>Lunes a viernes</strong>
+                  <p>8:00 a. m. a 1:00 p. m.</p>
+                  <p>2:00 p. m. a 7:00 p. m.</p>
+                </div>
+              </div>
+
+              <div class="contact-compact-item">
+                <span class="contact-item-icon"><i class="bi bi-calendar3" aria-hidden="true"></i></span>
+
+                <div>
+                  <strong>Sábados</strong>
+                  <p>8:00 a. m. a 1:00 p. m.</p>
+                </div>
+              </div>
+
+            </div>
           </div>
 
-          <div class="item">
-            <div class="icon-box icon-papel">
-              <img src="assets/img/icons/papel.png" alt="Documentos Públicos">
+          <div class="contact-home-column contact-home-column-details">
+            <div class="contact-column-heading">
+              <span class="contact-column-icon"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i></span>
+
+              <div>
+                <small>Canales institucionales</small>
+                <h3>Información de contacto</h3>
+              </div>
             </div>
-            <p>Documentos Públicos</p>
+
+            <div class="contact-compact-list">
+
+              <div class="contact-compact-item">
+                <span class="contact-item-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+
+                <div>
+                  <strong>Dirección</strong>
+                  <p>
+                    Centro Cultural Nohora Matallana, km 1 vía Tenjo–La Punta,
+                    vereda Chitasugá.
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-compact-item">
+                <span class="contact-item-icon"><i class="bi bi-telephone-fill" aria-hidden="true"></i></span>
+
+                <div>
+                  <strong>Teléfono</strong>
+                  <a href="tel:+573007274898">300 727 4898</a>
+                </div>
+              </div>
+
+              <div class="contact-compact-item contact-email-item">
+                <span class="contact-item-icon"><i class="bi bi-envelope-fill" aria-hidden="true"></i></span>
+
+                <div>
+                  <strong>Correos electrónicos</strong>
+
+                  <a
+                    href="mailto:institutodeculturayturismo@tenjo-cundinamarca.gov.co"
+                    class="contact-email"
+                  >
+                    institutodeculturayturismo@tenjo-cundinamarca.gov.co
+                  </a>
+
+                  <a
+                    href="mailto:biblioteca@tenjoculturayturismo.gov.co"
+                    class="contact-email"
+                  >
+                    biblioteca@tenjoculturayturismo.gov.co
+                  </a>
+                </div>
+              </div>
+
+            </div>
           </div>
 
         </div>
+
       </div>
-
-      <button class="btn-acceso">Acceder a Recursos</button>
-    </div>
-
-    <!-- COLUMNA 3 -->
-    <div class="col-contacto">
-
-      <h4>Horario y Contacto</h4>
-
-      <p>📅 Lunes a Viernes: 8:00 AM - 6:00 PM</p>
-      <p>📅 Sábado: 9:00 AM - 1:00 PM</p>
-
-      <hr>
-
-      <p>📍 Calle 125 Tenjo, Cundinamarca</p>
-      <p>📞 +57 125 456 7850</p>
-      <p>✉ contacto@biblioteca.com</p>
 
     </div>
 
   </div>
-
 </section>
 
-<footer class="footer-bottom">
+<footer class="footer-bottom home-footer-bottom">
   <div class="footer-band">
     <div class="container footer-bottom-content">
 
       <div class="footer-left">
-        <img src="assets/img/logotenjo.png" alt="Escudo institucional" class="footer-shield">
+        <img src="assets/img/culturablanco.png" alt="Instituto Municipal de Cultura y Turismo de Tenjo" class="footer-institute-logo">
         <p>
           <a href="#">Aviso Legal</a>
           <span>|</span>
@@ -372,7 +628,7 @@
 
       <div class="footer-right">
         <img src="assets/img/co.png" alt="Marca Colombia" class="footer-logos">
-        <img src="assets/img/culturablanco.png" alt="Logos institucionales" class="footer-logos">
+        <img src="assets/img/logotenjo.png" alt="Alcaldía de Tenjo" class="footer-city-logo">
       </div>
 
     </div>

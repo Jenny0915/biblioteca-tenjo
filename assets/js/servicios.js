@@ -25,7 +25,9 @@ document.addEventListener("DOMContentLoaded", () => {
       tarjetas.forEach((tarjeta) => {
         const texto = tarjeta.innerText.toLowerCase();
         const coincide = texto.includes(termino);
-        tarjeta.style.display = coincide || termino === "" ? "block" : "none";
+
+        tarjeta.style.display =
+          coincide || termino === "" ? "block" : "none";
       });
     };
 
@@ -47,9 +49,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const descripcion = tarjeta.dataset.descripcion || "";
     const detalle = tarjeta.dataset.detalle || "";
 
-    modalTitulo.textContent = titulo;
-    modalResumen.textContent = descripcion;
-    modalDetalle.textContent = detalle;
+    if (modalTitulo) modalTitulo.textContent = titulo;
+    if (modalResumen) modalResumen.textContent = descripcion;
+    if (modalDetalle) modalDetalle.textContent = detalle;
 
     modal.classList.add("is-open");
     modal.setAttribute("aria-hidden", "false");
@@ -58,6 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const cerrarModal = () => {
     if (!modal) return;
+
     modal.classList.remove("is-open");
     modal.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";

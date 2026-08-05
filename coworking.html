@@ -6,6 +6,7 @@
   <title>Reserva de Coworking | Biblioteca Pública Municipal</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,47 +34,72 @@
         <span></span>
       </div>
 
-      <nav class="nav-menu" id="nav-menu">
-  <a href="index.html">Inicio</a>
+            <nav class="nav-menu" id="nav-menu">
+        <a href="index.html">Inicio</a>
 
-  <div class="nav-item-dropdown">
-    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
-      Servicios
-      <span class="nav-caret">▾</span>
-    </button>
-    <div class="nav-submenu">
-      <a href="servicios.html">Servicios</a>
-      <a href="coworking.html" class="active" aria-current="page">Coworking</a>
-      <a href="documentacion.html">Documentación pública</a>
-      <a href="pqrs.html">PQRSDF</a>
-    </div>
-  </div>
+        <div class="nav-item-dropdown">
+          <button
+            class="nav-dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+          >
+            Servicios
+            <span class="nav-caret">▾</span>
+          </button>
 
-  <div class="nav-item-dropdown">
-    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
-      Actividades
-      <span class="nav-caret">▾</span>
-    </button>
-    <div class="nav-submenu">
-      <a href="actividades-transversales.html">Actividades transversales</a>
-      <a href="eventos.html">Eventos</a>
-    </div>
-  </div>
+          <div class="nav-submenu">
+            <a href="servicios.html">Servicios Básicos</a>
+            <a href="actividades-transversales.html">Actividades Transversales</a>
+            <a href="programas.html">Programas Bibliotecarios</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="coworking.html" class="active" aria-current="page">Solicitud Espacios</a>
+            <a href="pqrs.html">PQRSDF</a>
+          </div>
+        </div>
 
-  <div class="nav-item-dropdown">
-    <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
-      Biblioteca
-      <span class="nav-caret">▾</span>
-    </button>
-    <div class="nav-submenu">
-      <a href="sedes.html">Sedes</a>
-      <a href="contacto.html">Contacto</a>
-    </div>
-  </div>
-</nav>
+        <div class="nav-item-dropdown">
+          <button
+            class="nav-dropdown-toggle"
+            type="button"
+            aria-expanded="false"
+          >
+            Biblioteca
+            <span class="nav-caret">▾</span>
+          </button>
+
+          <div class="nav-submenu">
+            <a href="sedes.html">Sedes</a>
+            <a href="documentacion.html">Documentación Pública</a>
+            <a href="equipo.html">Equipo</a>
+            <a href="contacto.html">Contacto</a>
+          </div>
+        </div>
+
+        <a href="material-digital.html">Material Digital</a>
+      </nav>
 
     </div>
   </header>
+
+  <!-- REDES SOCIALES FLOTANTES -->
+  <aside class="social-floating" aria-label="Redes sociales de la Biblioteca">
+    <a href="#" class="social-floating-link social-facebook" aria-label="Facebook" title="Facebook">
+      <i class="bi bi-facebook" aria-hidden="true"></i>
+    </a>
+
+    <a href="#" class="social-floating-link social-instagram" aria-label="Instagram" title="Instagram">
+      <i class="bi bi-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="#" class="social-floating-link social-youtube" aria-label="YouTube" title="YouTube">
+      <i class="bi bi-youtube" aria-hidden="true"></i>
+    </a>
+
+    <a href="#" class="social-floating-link social-whatsapp" aria-label="WhatsApp" title="WhatsApp">
+      <i class="bi bi-whatsapp" aria-hidden="true"></i>
+    </a>
+  </aside>
+
 
   <main class="coworking-page">
 
@@ -91,7 +117,7 @@
 
           <form class="search-coworking" role="search">
             <input type="text" placeholder="Buscar en la biblioteca..." aria-label="Buscar en la biblioteca">
-            <button type="submit" aria-label="Buscar">🔍</button>
+            <button type="submit" aria-label="Buscar"><i class="bi bi-search" aria-hidden="true"></i></button>
           </form>
         </div>
 
@@ -126,22 +152,22 @@
               <h2>Información del espacio</h2>
 
               <div class="coworking-line">
-                <span class="coworking-icon">🪑</span>
+                <span class="coworking-icon"><i class="bi bi-person-workspace" aria-hidden="true"></i></span>
                 <p>Espacios disponibles para estudio, trabajo individual y reuniones pequeñas.</p>
               </div>
 
               <div class="coworking-line">
-                <span class="coworking-icon">🕘</span>
+                <span class="coworking-icon"><i class="bi bi-clock-fill" aria-hidden="true"></i></span>
                 <p>Lunes a viernes: 8:00 AM - 6:00 PM / Sábado: 9:00 AM - 1:00 PM.</p>
               </div>
 
               <div class="coworking-line">
-                <span class="coworking-icon">📍</span>
+                <span class="coworking-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
                 <p>Biblioteca Municipal Isabel Murillo de Luque, Tenjo - Cundinamarca.</p>
               </div>
 
               <div class="coworking-line">
-                <span class="coworking-icon">📩</span>
+                <span class="coworking-icon"><i class="bi bi-envelope-check-fill" aria-hidden="true"></i></span>
                 <p>La reserva está sujeta a disponibilidad y validación previa.</p>
               </div>
             </div>
@@ -152,7 +178,7 @@
           </aside>
 
           <div class="coworking-form-wrapper">
-            <form class="coworking-form" novalidate>
+            <form id="coworkingForm" class="coworking-form" novalidate>
 
               <div class="section-title">
                 <h3>Datos del solicitante <span>*</span></h3>
@@ -236,7 +262,7 @@
                 <textarea id="detalleReserva" name="detalleReserva" rows="6" maxlength="800" placeholder="Cuéntanos para qué necesitas el espacio y cualquier requerimiento importante" required></textarea>
                 <div class="form-meta">
                   <small class="error-message"></small>
-                  <small>0 / 800</small>
+                  <small id="contadorDetalle">0 / 800</small>
                 </div>
               </div>
 
@@ -253,7 +279,7 @@
                 <button type="submit" class="btn-coworking-enviar">Enviar Solicitud</button>
               </div>
 
-              <div class="form-status" aria-live="polite"></div>
+              <div id="coworkingFormStatus" class="form-status" aria-live="polite"></div>
             </form>
           </div>
 
@@ -267,30 +293,80 @@
     <div class="container">
       <div class="footer-wrapper footer-wrapper-simple">
 
-        <div class="footer-col-block">
+        <div class="footer-col-block footer-brand-block">
           <img src="assets/img/logobiblio.png" alt="Biblioteca" class="footer-biblio-logo">
         </div>
 
-        <div class="footer-col-block">
+        <div class="footer-col-block footer-info-block">
           <h4>Horario de atención</h4>
-          <p>🗓️ Lunes a Viernes: 8:00 AM - 6:00 PM</p>
-          <p>🗓️ Sábado: 9:00 AM - 1:00 PM</p>
+
+          <div class="footer-info-list">
+            <div class="footer-info-item">
+              <span class="footer-info-icon" aria-hidden="true">
+                <i class="bi bi-calendar3"></i>
+              </span>
+
+              <div class="footer-info-content">
+                <strong>Lunes a viernes</strong>
+                <p>8:00 am a 1:00 pm</p>
+                <p>2:00 pm a 7:00 pm</p>
+              </div>
+            </div>
+
+            <div class="footer-info-item">
+              <span class="footer-info-icon" aria-hidden="true">
+                <i class="bi bi-calendar3"></i>
+              </span>
+
+              <div class="footer-info-content">
+                <strong>Sábado</strong>
+                <p>8:00 am a 1:00 pm</p>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <div class="footer-col-block">
+        <div class="footer-col-block footer-info-block">
           <h4>Contáctanos</h4>
-          <p>📍 Calle 125, Tenjo, Cundinamarca</p>
-          <p>📞 +57 123 456 7850</p>
-          <p>✉️ contacto@biblioteca.com</p>
-        </div>
 
-        <div class="footer-col-block">
-          <h4>Síguenos</h4>
-          <div class="social-icons">
-            <span>📘</span>
-            <span>📷</span>
-            <span>▶️</span>
-            <span>🟢</span>
+          <div class="footer-info-list">
+            <div class="footer-info-item">
+              <span class="footer-info-icon" aria-hidden="true">
+                <i class="bi bi-geo-alt-fill"></i>
+              </span>
+
+              <div class="footer-info-content">
+                <strong>Dirección</strong>
+                <p>Centro Cultural Nohora Matallana, km 1 vía Tenjo - La Punta, vereda Chitasuga</p>
+              </div>
+            </div>
+
+            <div class="footer-info-item">
+              <span class="footer-info-icon" aria-hidden="true">
+                <i class="bi bi-telephone-fill"></i>
+              </span>
+
+              <div class="footer-info-content">
+                <strong>Teléfono</strong>
+                <a href="tel:+573007274898">+57 300 727 48 98</a>
+              </div>
+            </div>
+
+            <div class="footer-info-item">
+              <span class="footer-info-icon" aria-hidden="true">
+                <i class="bi bi-envelope-fill"></i>
+              </span>
+
+              <div class="footer-info-content">
+                <strong>Correos electrónicos</strong>
+                <a href="mailto:institutodeculturayturismo@tenjo-cundinamarca.gov.co">
+                  institutodeculturayturismo@tenjo-cundinamarca.gov.co
+                </a>
+                <a href="mailto:biblioteca@tenjoculturayturismo.gov.co">
+                  biblioteca@tenjoculturayturismo.gov.co
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -322,5 +398,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/script.js"></script>
+  <script src="assets/js/coworking.js"></script>
 </body>
 </html>

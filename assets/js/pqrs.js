@@ -62,8 +62,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     fileDropzone.addEventListener("drop", (e) => {
       const files = e.dataTransfer.files;
+
       if (files.length > 0) {
-        archivoPQRS.files = files;
+        const dataTransfer = new DataTransfer();
+        dataTransfer.items.add(files[0]);
+        archivoPQRS.files = dataTransfer.files;
         validarArchivo();
       }
     });
@@ -95,7 +98,7 @@ document.addEventListener("DOMContentLoaded", () => {
     e.preventDefault();
 
     limpiarErroresGenerales();
-    pqrsStatus.textContent = "";
+    if (pqrsStatus) pqrsStatus.textContent = "";
 
     const validaciones = [
       validarSelect(tipoSolicitante, "Selecciona tu perfil."),
@@ -113,23 +116,39 @@ document.addEventListener("DOMContentLoaded", () => {
     const esValido = validaciones.every(Boolean);
 
     if (!esValido) {
-      pqrsStatus.textContent = "Por favor corrige los campos marcados antes de continuar.";
-      pqrsStatus.classList.remove("success");
-      pqrsStatus.classList.add("error");
+      if (pqrsStatus) {
+        pqrsStatus.textContent = "Por favor corrige los campos marcados antes de continuar.";
+        pqrsStatus.classList.remove("success");
+        pqrsStatus.classList.add("error");
+      }
       return;
     }
 
-    pqrsStatus.textContent = "Formulario validado correctamente. La solicitud está lista para conectarse al backend.";
-    pqrsStatus.classList.remove("error");
-    pqrsStatus.classList.add("success");
+    if (pqrsStatus) {
+      pqrsStatus.textContent = "Formulario validado correctamente. La solicitud está lista para conectarse al backend.";
+      pqrsStatus.classList.remove("error");
+      pqrsStatus.classList.add("success");
+    }
 
     form.reset();
-    if (contadorDescripcion) contadorDescripcion.textContent = "0 / 1200";
-    if (fileInfo) fileInfo.textContent = "";
+
+    if (contadorDescripcion) {
+      contadorDescripcion.textContent = "0 / 1200";
+    }
+
+    if (fileInfo) {
+      fileInfo.textContent = "";
+    }
+
+    const fileError = document.querySelector(".file-error");
+    const checkboxError = document.querySelector(".checkbox-error");
+
+    if (fileError) fileError.textContent = "";
+    if (checkboxError) checkboxError.textContent = "";
   });
 
   function validarSelect(campo, mensaje) {
-    if (!campo.value.trim()) {
+    if (!campo || !campo.value.trim()) {
       mostrarError(campo, mensaje);
       return false;
     }

@@ -39,13 +39,18 @@ document.addEventListener("DOMContentLoaded", () => {
       const visible = matchesAudience && matchesSearch;
       card.hidden = !visible;
 
-      if (visible) visibleCount += 1;
+      if (visible) {
+        visibleCount += 1;
+      }
     });
 
     document.querySelectorAll(".audience-section").forEach((section) => {
       const audience = section.id;
+
       const hasVisibleCards = cards.some(
-        (card) => card.dataset.audience === audience && !card.hidden
+        (card) =>
+          card.dataset.audience === audience &&
+          !card.hidden
       );
 
       section.hidden = !hasVisibleCards;
@@ -62,6 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       tabs.forEach((item) => {
         const isActive = item === tab;
+
         item.classList.toggle("active", isActive);
         item.setAttribute("aria-selected", String(isActive));
       });

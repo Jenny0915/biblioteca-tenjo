@@ -1680,222 +1680,6 @@ button:focus-visible,
 }
 
 /* =========================
-   CALENDARIO DE EVENTOS
-   ========================= */
-.calendar-section {
-  padding: 18px 0 64px;
-}
-
-.calendar-heading {
-  margin-bottom: 24px;
-}
-
-.calendar-heading h2 {
-  font-family: var(--font-heading);
-  font-size: 3rem;
-  line-height: 0.95;
-  color: var(--color-primary);
-  margin-bottom: 12px;
-}
-
-.calendar-heading p {
-  max-width: 72ch;
-  margin: 0;
-  color: var(--color-neutral-700);
-}
-
-.calendar-filters {
-  display: grid;
-  grid-template-columns: 1.1fr 1fr 1fr 1fr auto;
-  gap: 14px;
-  align-items: end;
-  padding: 20px;
-  margin-bottom: 28px;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(0, 68, 32, 0.09);
-  box-shadow: var(--shadow-sm);
-}
-
-.calendar-field {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.calendar-field label {
-  font-family: var(--font-ui);
-  font-size: 0.78rem;
-  font-weight: 800;
-  color: var(--color-primary);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.calendar-field input,
-.calendar-field select {
-  width: 100%;
-  min-height: 46px;
-  padding: 10px 12px;
-  border: 1px solid rgba(98, 97, 97, 0.18);
-  border-radius: 10px;
-  background: #fff;
-  color: var(--color-neutral-700);
-  font-family: var(--font-body);
-  font-size: 0.92rem;
-  outline: none;
-}
-
-.calendar-field input:focus,
-.calendar-field select:focus {
-  border-color: rgba(234, 193, 8, 0.85);
-  box-shadow: 0 0 0 4px rgba(234, 193, 8, 0.14);
-}
-
-.calendar-search-btn {
-  min-height: 46px;
-  padding: 10px 24px;
-  border: none;
-  border-radius: 10px;
-  background: linear-gradient(180deg, var(--color-accent-soft), var(--color-accent));
-  color: var(--color-primary-dark);
-  font-family: var(--font-ui);
-  font-weight: 800;
-  box-shadow: 0 10px 20px rgba(234, 193, 8, 0.24);
-  cursor: pointer;
-}
-
-.calendar-search-btn:hover,
-.calendar-search-btn:focus-visible {
-  transform: translateY(-2px);
-  background: linear-gradient(180deg, #f6dc59, var(--color-accent-dark));
-}
-
-.calendar-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.calendar-card {
-  overflow: hidden;
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.96);
-  border: 1px solid rgba(0, 68, 32, 0.08);
-  box-shadow: var(--shadow-sm);
-  transition: transform var(--transition-base), box-shadow var(--transition-base);
-}
-
-.calendar-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-md);
-}
-
-.calendar-card[hidden] {
-  display: none;
-}
-
-.calendar-card-image {
-  position: relative;
-  height: 210px;
-  overflow: hidden;
-  background: #f2f2f2;
-}
-
-.calendar-card-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.calendar-date {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 58px;
-  min-height: 66px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.96);
-  color: var(--color-primary);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
-}
-
-.calendar-date span {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  font-weight: 800;
-}
-
-.calendar-date strong {
-  font-family: var(--font-heading);
-  font-size: 1.8rem;
-  line-height: 1;
-}
-
-.calendar-card-body {
-  padding: 18px 18px 20px;
-}
-
-.calendar-category {
-  display: inline-block;
-  margin-bottom: 8px;
-  color: var(--color-accent-dark);
-  font-family: var(--font-ui);
-  font-size: 0.76rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.calendar-card h3 {
-  font-family: var(--font-accent);
-  color: var(--color-primary);
-  font-size: 1.35rem;
-  line-height: 1.15;
-  margin-bottom: 10px;
-}
-
-.calendar-card p {
-  min-height: 76px;
-  margin-bottom: 16px;
-  color: var(--color-neutral-700);
-  font-size: 0.94rem;
-  text-align: justify;
-}
-
-.calendar-card a {
-  display: inline-flex;
-  padding: 10px 18px;
-  border-radius: 999px;
-  background: var(--color-accent);
-  color: var(--color-primary-dark);
-  text-decoration: none;
-  font-family: var(--font-ui);
-  font-weight: 800;
-  font-size: 0.9rem;
-}
-
-.calendar-card a:hover,
-.calendar-card a:focus-visible {
-  background: var(--color-accent-dark);
-  transform: translateY(-2px);
-}
-
-.calendar-empty {
-  margin: 20px 0 0;
-  padding: 18px;
-  border-radius: 14px;
-  background: rgba(150, 2, 2, 0.06);
-  color: var(--color-secondary);
-  font-weight: 700;
-  text-align: center;
-}
-
-/* =========================
    SEDES EN HOME
    ========================= */
 .invite-card-sedes {
@@ -2019,13 +1803,6 @@ button:focus-visible,
    RESPONSIVE AJUSTES HOME
    ========================= */
 @media (max-width: 1200px) {
-  .calendar-filters {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .calendar-search-btn {
-    width: 100%;
-  }
 
   .invite-card-sedes {
     grid-template-columns: 0.52fr 1.48fr;
@@ -2036,10 +1813,6 @@ button:focus-visible,
   .hero p {
     font-size: 1.08rem;
     text-align: left;
-  }
-
-  .calendar-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .invite-card-sedes,
@@ -2070,18 +1843,8 @@ button:focus-visible,
 }
 
 @media (max-width: 768px) {
-  .calendar-heading h2 {
-    font-size: 2.25rem;
-  }
 
   .calendar-filters,
-  .calendar-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .calendar-card-image {
-    height: 230px;
-  }
 
   .home-sedes-grid {
     gap: 12px;
@@ -2098,17 +1861,6 @@ button:focus-visible,
 }
 
 @media (max-width: 576px) {
-  .calendar-section {
-    padding-bottom: 44px;
-  }
-
-  .calendar-filters {
-    padding: 16px;
-  }
-
-  .calendar-card-image {
-    height: 205px;
-  }
 
   .invite-card-sedes .invite-visual img {
     width: 210px;
@@ -3599,126 +3351,6 @@ button:focus-visible,
 }
 
 /* =========================
-   EVENTOS DESTACADOS
-   ========================= */
-.calendar-section {
-  padding: 28px 0 72px;
-}
-
-.calendar-heading {
-  max-width: 860px;
-}
-
-.calendar-heading h2 {
-  max-width: 16ch;
-  font-size: 3.15rem;
-}
-
-.calendar-heading p {
-  font-size: 0.98rem;
-  line-height: 1.68;
-  text-align: justify;
-}
-
-.calendar-search-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-}
-
-.calendar-grid-featured {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 26px;
-}
-
-.calendar-card-featured {
-  display: grid;
-  grid-template-rows: 255px minmax(0, 1fr);
-  border-radius: 22px;
-}
-
-.calendar-card-featured .calendar-card-image {
-  height: 255px;
-}
-
-.calendar-card-featured .calendar-card-image::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(
-      180deg,
-      rgba(0,0,0,0.02) 35%,
-      rgba(0,68,32,0.26) 100%
-    );
-  pointer-events: none;
-}
-
-.calendar-date-year {
-  z-index: 2;
-  width: auto;
-  min-width: 78px;
-  min-height: 64px;
-  padding: 9px 12px;
-}
-
-.calendar-date-year span {
-  font-size: 0.62rem;
-  letter-spacing: 0.055em;
-}
-
-.calendar-date-year strong {
-  font-family: var(--font-accent);
-  font-size: 1.18rem;
-  line-height: 1.1;
-}
-
-.calendar-card-featured .calendar-card-body {
-  display: flex;
-  flex-direction: column;
-  padding: 22px 22px 24px;
-}
-
-.calendar-card-featured h3 {
-  font-size: 1.58rem;
-  line-height: 1.12;
-}
-
-.calendar-card-featured p {
-  min-height: auto;
-  margin-bottom: 17px;
-  font-size: 0.91rem;
-  line-height: 1.64;
-}
-
-.calendar-card-highlights {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin-bottom: 19px;
-}
-
-.calendar-card-highlights span {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 9px;
-  border-radius: 999px;
-  background: rgba(0,68,32,0.06);
-  color: var(--color-primary);
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  font-weight: 700;
-}
-
-.calendar-card-featured .calendar-card-body > a {
-  width: fit-content;
-  margin-top: auto;
-  gap: 8px;
-}
-
-/* =========================
    SEDES: BRANDING UNIFICADO
    ========================= */
 .home-invite {
@@ -3899,20 +3531,6 @@ button:focus-visible,
     max-height: 142px;
   }
 
-  .calendar-grid-featured {
-    grid-template-columns: 1fr;
-  }
-
-  .calendar-card-featured {
-    grid-template-columns: 0.92fr 1.08fr;
-    grid-template-rows: 1fr;
-  }
-
-  .calendar-card-featured .calendar-card-image {
-    height: 100%;
-    min-height: 390px;
-  }
-
   .sedes-home-header {
     grid-template-columns: 1fr;
     gap: 12px;
@@ -3933,20 +3551,6 @@ button:focus-visible,
   .icon-llave img,
   .icon-services img {
     max-height: 165px;
-  }
-
-  .calendar-heading h2 {
-    max-width: none;
-    font-size: 2.35rem;
-  }
-
-  .calendar-card-featured {
-    display: block;
-  }
-
-  .calendar-card-featured .calendar-card-image {
-    height: 230px;
-    min-height: 0;
   }
 
   .sedes-home-section {
@@ -4000,11 +3604,309 @@ button:focus-visible,
     font-size: 0.82rem;
   }
 
-  .calendar-card-featured .calendar-card-body {
-    padding: 19px 17px 21px;
-  }
-
   .sedes-home-title h2 {
     font-size: 2.35rem;
+  }
+}
+
+/* =========================================================
+   HOME - PRÓXIMOS EVENTOS Y FECHAS DESTACADAS
+   Vista resumida; la consulta completa vive en eventos.html
+   ========================================================= */
+.home-events {
+  padding: 30px 0 66px;
+}
+
+.home-events-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 24px;
+}
+
+.home-events-heading {
+  max-width: 760px;
+}
+
+.home-events-heading h2 {
+  max-width: 17ch;
+  margin: 0 0 11px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 3.05rem;
+  line-height: 0.96;
+}
+
+.home-events-heading p {
+  max-width: 68ch;
+  margin: 0;
+  color: var(--color-neutral-700);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.home-events-all {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  color: var(--color-primary);
+  font-family: var(--font-ui);
+  font-size: 0.91rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.home-events-all:hover,
+.home-events-all:focus-visible {
+  color: var(--color-secondary);
+  transform: translateX(3px);
+}
+
+.home-events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.home-event-card {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 138px minmax(0, 1fr);
+  gap: 17px;
+  align-items: center;
+  min-height: 210px;
+  padding: 16px;
+  border: 1px solid rgba(0,68,32,0.09);
+  border-radius: 21px;
+  background: rgba(255,255,255,0.97);
+  box-shadow:
+    0 12px 28px rgba(0,0,0,0.06);
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.home-event-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0,68,32,0.16);
+  box-shadow:
+    0 18px 34px rgba(0,0,0,0.09);
+}
+
+.home-event-visual {
+  position: relative;
+  width: 138px;
+  height: 158px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 17px;
+  background: #fff;
+}
+
+.home-event-visual img {
+  width: auto;
+  max-width: 96%;
+  height: 144px;
+  max-height: 94%;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 9px rgba(0,0,0,0.07));
+  transition: transform var(--transition-base);
+}
+
+.home-event-card:hover .home-event-visual img {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.home-event-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.home-event-date {
+  display: inline-flex;
+  margin-bottom: 8px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #fff;
+  font-family: var(--font-ui);
+  font-size: 0.64rem;
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.home-event-category {
+  width: 100%;
+  display: block;
+  margin-bottom: 7px;
+  overflow: hidden;
+  color: var(--color-accent-dark);
+  font-family: var(--font-ui);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.home-event-card h3 {
+  display: -webkit-box;
+  margin: 0 0 8px;
+  overflow: hidden;
+  color: var(--color-primary);
+  font-family: var(--font-accent);
+  font-size: 1.08rem;
+  line-height: 1.2;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.home-event-card p {
+  display: -webkit-box;
+  margin: 0 0 13px;
+  overflow: hidden;
+  color: var(--color-neutral-700);
+  font-size: 0.73rem;
+  line-height: 1.48;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.home-event-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  color: var(--color-primary);
+  font-family: var(--font-ui);
+  font-size: 0.73rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.home-event-card-link:hover,
+.home-event-card-link:focus-visible {
+  color: var(--color-secondary);
+}
+
+@media (max-width: 1199px) {
+  .home-events-grid {
+    gap: 16px;
+  }
+
+  .home-event-card {
+    grid-template-columns: 116px minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .home-event-visual {
+    width: 116px;
+    height: 145px;
+  }
+
+  .home-event-visual img {
+    height: 132px;
+  }
+}
+
+@media (max-width: 991px) {
+  .home-events-header {
+    align-items: flex-start;
+  }
+
+  .home-events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-event-card {
+    grid-template-columns: 150px minmax(0, 1fr);
+    max-width: 760px;
+    min-height: 188px;
+  }
+
+  .home-event-visual {
+    width: 150px;
+    height: 156px;
+  }
+
+  .home-event-visual img {
+    height: 144px;
+  }
+
+  .home-event-card h3 {
+    font-size: 1.18rem;
+  }
+
+  .home-event-card p {
+    font-size: 0.79rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-events {
+    padding: 24px 0 50px;
+  }
+
+  .home-events-header {
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .home-events-heading h2 {
+    max-width: none;
+    font-size: 2.35rem;
+  }
+
+  .home-events-all {
+    margin: 0;
+  }
+
+  .home-event-card {
+    grid-template-columns: 120px minmax(0, 1fr);
+    min-height: 170px;
+  }
+
+  .home-event-visual {
+    width: 120px;
+    height: 140px;
+  }
+
+  .home-event-visual img {
+    height: 126px;
+  }
+}
+
+@media (max-width: 520px) {
+  .home-event-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .home-event-visual {
+    width: 100%;
+    height: 170px;
+  }
+
+  .home-event-visual img {
+    height: 156px;
+    max-width: 78%;
+  }
+
+  .home-event-content {
+    align-items: flex-start;
   }
 }
